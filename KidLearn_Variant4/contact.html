@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Зворотній зв’язок — KidLearn</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <img class="logo" src="assets/images/logo.svg" alt="Логотип KidLearn" style="width:54px;height:54px;">
+      <div>
+        <h1>Зворотній зв’язок</h1>
+        <div>Ваші відгуки та пропозиції допомагають нам ставати кращими</div>
+      </div>
+      <div class="header-actions">
+        <a class="btn" href="index.html">Головна</a>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="index.html">Головна</a>
+      <a href="courses.html">Навчальні матеріали</a>
+      <a class="active" href="contact.html">Зворотній зв’язок</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <article class="article form">
+      <form>
+        <fieldset>
+          <legend>Персональна інформація</legend>
+          <label for="parentName">Прізвище та ім’я батьків</label>
+          <input type="text" id="parentName" name="parentName" required>
+          <label for="parentEmail">E-mail батьків</label>
+          <input type="email" id="parentEmail" name="parentEmail" required>
+          <label for="childAge">Вік дитини</label>
+          <input type="number" id="childAge" name="childAge" min="3" max="15" required>
+          <p>Стать дитини</p>
+          <label><input type="radio" name="gender" value="girl" required> Дівчинка</label>
+          <label><input type="radio" name="gender" value="boy"> Хлопчик</label>
+          <label><input type="radio" name="gender" value="other"> Інше</label>
+        </fieldset>
+        <label for="purpose">Мета зворотнього зв’язку</label>
+        <select id="purpose" name="purpose" required>
+          <option value="">Оберіть…</option>
+          <option>Співпраця</option>
+          <option>Скарга на неякісний контент</option>
+          <option>Пропозиція</option>
+          <option>Наявність помилки</option>
+        </select>
+        <label for="details">Детально</label>
+        <textarea id="details" name="details" maxlength="500" placeholder="Опишіть вашу пропозицію чи питання (до 500 символів)"></textarea>
+        <div>
+          <label><input type="checkbox" name="consent" required> Погоджуюсь на обробку інформації</label>
+        </div>
+        <p class="form-actions">
+          <input type="submit" value="Надіслати">
+          <input type="reset" value="Очистити">
+        </p>
+      </form>
+    </article>
+    <aside>
+      <h3>Контакти</h3>
+      <p>Тел.: +380 (44) 000-00-00<br>E-mail: hello@kidlearn.edu</p>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2025 KidLearn</div>
+      <div style="text-align:right">Форма зворотнього зв’язку</div>
+    </div>
+  </footer>
+</body>
+</html>
